@@ -517,11 +517,18 @@
           <p class="subscribe-title">Subscribe</p>
           <form class="form-subscribe">
             <label class="label-wrapper">
-              <input class="email-input" type="email" name="subscribe" placeholder="E-mail" required>
+              <input
+                class="email-input"
+                type="email"
+                name="subscribe"
+                placeholder="E-mail"
+                required
+              />
             </label>
-            <button class="subscribe-button" type="submit">Subscribe
+            <button class="subscribe-button" type="submit">
+              Subscribe
               <svg class="subscribe-icon" width="24" height="24">
-               <use href="./images/icons.svg#icon-Frame-3"></use>
+                <use href="./images/icons.svg#icon-Frame-3"></use>
               </svg>
             </button>
           </form>
@@ -529,14 +536,28 @@
       </div>
     </footer>
 
-    <div class="backdrop" data-modal>
-      <div class="modal" id="modal">
-        <button class="close-button" type="button" data-modal-close>
+    <div class="backdrop" id="modal" data-modal>
+      <div
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <button
+          class="close-button"
+          type="button"
+          data-modal-close
+          aria-label="Close dialog"
+        >
           <svg class="close-icon" width="8" height="8">
             <use href="./images/icons.svg#icon-close-black-18dp-2-1"></use>
           </svg>
         </button>
-        <p class="modal-title">Leave your contacts and we will call you back</p>
+
+        <p class="modal-title" id="modal-title">
+          Leave your contacts and we will call you back
+        </p>
+
         <form class="modal-form" name="review">
           <div class="input-container">
             <label class="label-item" for="user-name">Name</label>
